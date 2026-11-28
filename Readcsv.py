@@ -1,14 +1,23 @@
-import csv
+# Head function returns the first 5 rows for the object basede on position.
+# Tail function is used to view last 5 rows of a Dataframe.
+import pandas as pd
 
-data = [
-    ["Name", "Age", "City", "Marks"],
-    ["Rahul", 21, "Pune", 85],
-    ["Amit", 22, "Mumbai", 90],
-    ["Priya", 20, "Nashik", 88]
-]
+DataFrame = pd.read_csv('hello.csv')
+FirstColumn = 5
+lastColumn = 5
+print(DataFrame.head(FirstColumn)) # 
+print(DataFrame.tail(lastColumn))
 
-with open("students.csv", "w") as file:
-    writer = csv.writer(file)
-    writer.writerows(data)
 
-print("CSV file created successfully!")
+
+
+
+
+
+
+
+
+
+
+
+
